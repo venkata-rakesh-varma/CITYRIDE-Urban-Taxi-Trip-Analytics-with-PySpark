@@ -1,0 +1,8 @@
+{"pickup_borough":"Queens","avg_distance":12.5,"avg_duration":39.96,"avg_total_fare":77.3,"total_trips":285451}
+{"pickup_borough":"EWR","avg_distance":1.77,"avg_duration":4.35,"avg_total_fare":119.6,"total_trips":124}
+{"pickup_borough":"Unknown","avg_distance":5.13,"avg_duration":24.24,"avg_total_fare":39.0,"total_trips":3482}
+{"pickup_borough":"Brooklyn","avg_distance":4.43,"avg_duration":21.62,"avg_total_fare":33.47,"total_trips":20131}
+{"pickup_borough":"Staten Island","avg_distance":8.49,"avg_duration":27.72,"avg_total_fare":39.06,"total_trips":71}
+{"pickup_borough":"N/A","avg_distance":13.83,"avg_duration":16.64,"avg_total_fare":101.88,"total_trips":864}
+{"pickup_borough":"Manhattan","avg_distance":2.28,"avg_duration":15.53,"avg_total_fare":25.12,"total_trips":2608867}
+{"pickup_borough":"Bronx","avg_distance":5.75,"avg_duration":21.67,"avg_total_fare":31.08,"total_trips":2031}

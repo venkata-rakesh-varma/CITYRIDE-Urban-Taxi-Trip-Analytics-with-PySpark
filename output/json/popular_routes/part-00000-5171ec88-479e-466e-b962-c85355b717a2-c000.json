@@ -1,0 +1,10 @@
+{"pickup_zone":"Upper East Side South","dropoff_zone":"Upper East Side North","total_trips":27775}
+{"pickup_zone":"Upper East Side North","dropoff_zone":"Upper East Side South","total_trips":23101}
+{"pickup_zone":"Upper East Side South","dropoff_zone":"Upper East Side South","total_trips":17640}
+{"pickup_zone":"Upper East Side North","dropoff_zone":"Upper East Side North","total_trips":16130}
+{"pickup_zone":"Midtown Center","dropoff_zone":"Upper East Side South","total_trips":11516}
+{"pickup_zone":"Upper East Side South","dropoff_zone":"Midtown Center","total_trips":10357}
+{"pickup_zone":"Midtown Center","dropoff_zone":"Upper East Side North","total_trips":9265}
+{"pickup_zone":"Lincoln Square East","dropoff_zone":"Upper West Side South","total_trips":8966}
+{"pickup_zone":"Upper East Side South","dropoff_zone":"Midtown East","total_trips":8890}
+{"pickup_zone":"Upper West Side South","dropoff_zone":"Lincoln Square East","total_trips":8338}

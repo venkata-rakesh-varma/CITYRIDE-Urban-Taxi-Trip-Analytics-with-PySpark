@@ -1,0 +1,248 @@
+{"pickup_borough":"Bronx","pickup_zone":"Mott Haven/Port Morris","total_trips":345,"zone_rank":1}
+{"pickup_borough":"Bronx","pickup_zone":"West Concourse","total_trips":196,"zone_rank":2}
+{"pickup_borough":"Bronx","pickup_zone":"Melrose South","total_trips":127,"zone_rank":3}
+{"pickup_borough":"Bronx","pickup_zone":"East Concourse/Concourse Village","total_trips":92,"zone_rank":4}
+{"pickup_borough":"Bronx","pickup_zone":"Spuyten Duyvil/Kingsbridge","total_trips":76,"zone_rank":5}
+{"pickup_borough":"Bronx","pickup_zone":"Highbridge","total_trips":71,"zone_rank":6}
+{"pickup_borough":"Bronx","pickup_zone":"Soundview/Castle Hill","total_trips":69,"zone_rank":7}
+{"pickup_borough":"Bronx","pickup_zone":"University Heights/Morris Heights","total_trips":61,"zone_rank":8}
+{"pickup_borough":"Bronx","pickup_zone":"Mount Hope","total_trips":59,"zone_rank":9}
+{"pickup_borough":"Bronx","pickup_zone":"Morrisania/Melrose","total_trips":58,"zone_rank":10}
+{"pickup_borough":"Bronx","pickup_zone":"Williamsbridge/Olinville","total_trips":54,"zone_rank":11}
+{"pickup_borough":"Bronx","pickup_zone":"Riverdale/North Riverdale/Fieldston","total_trips":45,"zone_rank":12}
+{"pickup_borough":"Bronx","pickup_zone":"Bedford Park","total_trips":44,"zone_rank":13}
+{"pickup_borough":"Bronx","pickup_zone":"Claremont/Bathgate","total_trips":43,"zone_rank":14}
+{"pickup_borough":"Bronx","pickup_zone":"Van Cortlandt Village","total_trips":42,"zone_rank":15}
+{"pickup_borough":"Bronx","pickup_zone":"Hunts Point","total_trips":42,"zone_rank":15}
+{"pickup_borough":"Bronx","pickup_zone":"Kingsbridge Heights","total_trips":40,"zone_rank":17}
+{"pickup_borough":"Bronx","pickup_zone":"Belmont","total_trips":37,"zone_rank":18}
+{"pickup_borough":"Bronx","pickup_zone":"Woodlawn/Wakefield","total_trips":36,"zone_rank":19}
+{"pickup_borough":"Bronx","pickup_zone":"West Farms/Bronx River","total_trips":35,"zone_rank":20}
+{"pickup_borough":"Bronx","pickup_zone":"East Tremont","total_trips":34,"zone_rank":21}
+{"pickup_borough":"Bronx","pickup_zone":"Soundview/Bruckner","total_trips":32,"zone_rank":22}
+{"pickup_borough":"Bronx","pickup_zone":"Van Nest/Morris Park","total_trips":31,"zone_rank":23}
+{"pickup_borough":"Bronx","pickup_zone":"Co-Op City","total_trips":31,"zone_rank":23}
+{"pickup_borough":"Bronx","pickup_zone":"Schuylerville/Edgewater Park","total_trips":31,"zone_rank":23}
+{"pickup_borough":"Bronx","pickup_zone":"Longwood","total_trips":30,"zone_rank":26}
+{"pickup_borough":"Bronx","pickup_zone":"Westchester Village/Unionport","total_trips":30,"zone_rank":26}
+{"pickup_borough":"Bronx","pickup_zone":"Eastchester","total_trips":29,"zone_rank":28}
+{"pickup_borough":"Bronx","pickup_zone":"Parkchester","total_trips":29,"zone_rank":28}
+{"pickup_borough":"Bronx","pickup_zone":"Norwood","total_trips":28,"zone_rank":30}
+{"pickup_borough":"Bronx","pickup_zone":"Crotona Park East","total_trips":26,"zone_rank":31}
+{"pickup_borough":"Bronx","pickup_zone":"Pelham Parkway","total_trips":25,"zone_rank":32}
+{"pickup_borough":"Bronx","pickup_zone":"Bronxdale","total_trips":22,"zone_rank":33}
+{"pickup_borough":"Bronx","pickup_zone":"Fordham South","total_trips":21,"zone_rank":34}
+{"pickup_borough":"Bronx","pickup_zone":"Allerton/Pelham Gardens","total_trips":18,"zone_rank":35}
+{"pickup_borough":"Bronx","pickup_zone":"Van Cortlandt Park","total_trips":13,"zone_rank":36}
+{"pickup_borough":"Bronx","pickup_zone":"Bronx Park","total_trips":12,"zone_rank":37}
+{"pickup_borough":"Bronx","pickup_zone":"Pelham Bay Park","total_trips":5,"zone_rank":38}
+{"pickup_borough":"Bronx","pickup_zone":"City Island","total_trips":5,"zone_rank":38}
+{"pickup_borough":"Bronx","pickup_zone":"Pelham Bay","total_trips":4,"zone_rank":40}
+{"pickup_borough":"Bronx","pickup_zone":"Country Club","total_trips":3,"zone_rank":41}
+{"pickup_borough":"Brooklyn","pickup_zone":"Williamsburg (North Side)","total_trips":1873,"zone_rank":1}
+{"pickup_borough":"Brooklyn","pickup_zone":"Downtown Brooklyn/MetroTech","total_trips":1652,"zone_rank":2}
+{"pickup_borough":"Brooklyn","pickup_zone":"DUMBO/Vinegar Hill","total_trips":1452,"zone_rank":3}
+{"pickup_borough":"Brooklyn","pickup_zone":"Fort Greene","total_trips":1406,"zone_rank":4}
+{"pickup_borough":"Brooklyn","pickup_zone":"Williamsburg (South Side)","total_trips":1286,"zone_rank":5}
+{"pickup_borough":"Brooklyn","pickup_zone":"Brooklyn Heights","total_trips":1283,"zone_rank":6}
+{"pickup_borough":"Brooklyn","pickup_zone":"Boerum Hill","total_trips":1145,"zone_rank":7}
+{"pickup_borough":"Brooklyn","pickup_zone":"East Williamsburg","total_trips":1119,"zone_rank":8}
+{"pickup_borough":"Brooklyn","pickup_zone":"Greenpoint","total_trips":1042,"zone_rank":9}
+{"pickup_borough":"Brooklyn","pickup_zone":"Park Slope","total_trips":813,"zone_rank":10}
+{"pickup_borough":"Brooklyn","pickup_zone":"Bushwick South","total_trips":611,"zone_rank":11}
+{"pickup_borough":"Brooklyn","pickup_zone":"Red Hook","total_trips":578,"zone_rank":12}
+{"pickup_borough":"Brooklyn","pickup_zone":"Crown Heights North","total_trips":481,"zone_rank":13}
+{"pickup_borough":"Brooklyn","pickup_zone":"Clinton Hill","total_trips":390,"zone_rank":14}
+{"pickup_borough":"Brooklyn","pickup_zone":"Cobble Hill","total_trips":381,"zone_rank":15}
+{"pickup_borough":"Brooklyn","pickup_zone":"Bushwick North","total_trips":361,"zone_rank":16}
+{"pickup_borough":"Brooklyn","pickup_zone":"Bedford","total_trips":338,"zone_rank":17}
+{"pickup_borough":"Brooklyn","pickup_zone":"Carroll Gardens","total_trips":319,"zone_rank":18}
+{"pickup_borough":"Brooklyn","pickup_zone":"Stuyvesant Heights","total_trips":284,"zone_rank":19}
+{"pickup_borough":"Brooklyn","pickup_zone":"Sunset Park West","total_trips":273,"zone_rank":20}
+{"pickup_borough":"Brooklyn","pickup_zone":"Prospect-Lefferts Gardens","total_trips":265,"zone_rank":21}
+{"pickup_borough":"Brooklyn","pickup_zone":"Prospect Heights","total_trips":263,"zone_rank":22}
+{"pickup_borough":"Brooklyn","pickup_zone":"Canarsie","total_trips":212,"zone_rank":23}
+{"pickup_borough":"Brooklyn","pickup_zone":"Brooklyn Navy Yard","total_trips":210,"zone_rank":24}
+{"pickup_borough":"Brooklyn","pickup_zone":"Flatbush/Ditmas Park","total_trips":210,"zone_rank":24}
+{"pickup_borough":"Brooklyn","pickup_zone":"Bay Ridge","total_trips":137,"zone_rank":26}
+{"pickup_borough":"Brooklyn","pickup_zone":"Gowanus","total_trips":132,"zone_rank":27}
+{"pickup_borough":"Brooklyn","pickup_zone":"Crown Heights South","total_trips":130,"zone_rank":28}
+{"pickup_borough":"Brooklyn","pickup_zone":"East New York","total_trips":127,"zone_rank":29}
+{"pickup_borough":"Brooklyn","pickup_zone":"East Flatbush/Remsen Village","total_trips":116,"zone_rank":30}
+{"pickup_borough":"Brooklyn","pickup_zone":"Columbia Street","total_trips":105,"zone_rank":31}
+{"pickup_borough":"Brooklyn","pickup_zone":"Erasmus","total_trips":95,"zone_rank":32}
+{"pickup_borough":"Brooklyn","pickup_zone":"South Williamsburg","total_trips":91,"zone_rank":33}
+{"pickup_borough":"Brooklyn","pickup_zone":"East Flatbush/Farragut","total_trips":87,"zone_rank":34}
+{"pickup_borough":"Brooklyn","pickup_zone":"Flatlands","total_trips":82,"zone_rank":35}
+{"pickup_borough":"Brooklyn","pickup_zone":"Brownsville","total_trips":78,"zone_rank":36}
+{"pickup_borough":"Brooklyn","pickup_zone":"Ocean Hill","total_trips":75,"zone_rank":37}
+{"pickup_borough":"Brooklyn","pickup_zone":"Kensington","total_trips":61,"zone_rank":38}
+{"pickup_borough":"Brooklyn","pickup_zone":"Prospect Park","total_trips":59,"zone_rank":39}
+{"pickup_borough":"Brooklyn","pickup_zone":"Windsor Terrace","total_trips":56,"zone_rank":40}
+{"pickup_borough":"Brooklyn","pickup_zone":"Borough Park","total_trips":42,"zone_rank":41}
+{"pickup_borough":"Brooklyn","pickup_zone":"East New York/Pennsylvania Avenue","total_trips":40,"zone_rank":42}
+{"pickup_borough":"Brooklyn","pickup_zone":"Cypress Hills","total_trips":38,"zone_rank":43}
+{"pickup_borough":"Brooklyn","pickup_zone":"Marine Park/Mill Basin","total_trips":34,"zone_rank":44}
+{"pickup_borough":"Brooklyn","pickup_zone":"Bensonhurst West","total_trips":32,"zone_rank":45}
+{"pickup_borough":"Brooklyn","pickup_zone":"Midwood","total_trips":29,"zone_rank":46}
+{"pickup_borough":"Brooklyn","pickup_zone":"Sunset Park East","total_trips":26,"zone_rank":47}
+{"pickup_borough":"Brooklyn","pickup_zone":"Marine Park/Floyd Bennett Field","total_trips":25,"zone_rank":48}
+{"pickup_borough":"Brooklyn","pickup_zone":"Bensonhurst East","total_trips":20,"zone_rank":49}
+{"pickup_borough":"Brooklyn","pickup_zone":"Homecrest","total_trips":20,"zone_rank":49}
+{"pickup_borough":"Brooklyn","pickup_zone":"Ocean Parkway South","total_trips":19,"zone_rank":51}
+{"pickup_borough":"Brooklyn","pickup_zone":"Dyker Heights","total_trips":19,"zone_rank":51}
+{"pickup_borough":"Brooklyn","pickup_zone":"Coney Island","total_trips":19,"zone_rank":51}
+{"pickup_borough":"Brooklyn","pickup_zone":"Sheepshead Bay","total_trips":19,"zone_rank":51}
+{"pickup_borough":"Brooklyn","pickup_zone":"Brighton Beach","total_trips":18,"zone_rank":55}
+{"pickup_borough":"Brooklyn","pickup_zone":"Starrett City","total_trips":16,"zone_rank":56}
+{"pickup_borough":"Brooklyn","pickup_zone":"Manhattan Beach","total_trips":11,"zone_rank":57}
+{"pickup_borough":"Brooklyn","pickup_zone":"Madison","total_trips":10,"zone_rank":58}
+{"pickup_borough":"Brooklyn","pickup_zone":"Gravesend","total_trips":9,"zone_rank":59}
+{"pickup_borough":"Brooklyn","pickup_zone":"Bath Beach","total_trips":6,"zone_rank":60}
+{"pickup_borough":"Brooklyn","pickup_zone":"Green-Wood Cemetery","total_trips":1,"zone_rank":61}
+{"pickup_borough":"EWR","pickup_zone":"Newark Airport","total_trips":124,"zone_rank":1}
+{"pickup_borough":"Manhattan","pickup_zone":"Upper East Side South","total_trips":171403,"zone_rank":1}
+{"pickup_borough":"Manhattan","pickup_zone":"Upper East Side North","total_trips":145878,"zone_rank":2}
+{"pickup_borough":"Manhattan","pickup_zone":"Midtown Center","total_trips":138902,"zone_rank":3}
+{"pickup_borough":"Manhattan","pickup_zone":"Lincoln Square East","total_trips":105801,"zone_rank":4}
+{"pickup_borough":"Manhattan","pickup_zone":"Midtown East","total_trips":105154,"zone_rank":5}
+{"pickup_borough":"Manhattan","pickup_zone":"Penn Station/Madison Sq West","total_trips":101035,"zone_rank":6}
+{"pickup_borough":"Manhattan","pickup_zone":"Times Sq/Theatre District","total_trips":89551,"zone_rank":7}
+{"pickup_borough":"Manhattan","pickup_zone":"Midtown North","total_trips":88235,"zone_rank":8}
+{"pickup_borough":"Manhattan","pickup_zone":"Upper West Side South","total_trips":82375,"zone_rank":9}
+{"pickup_borough":"Manhattan","pickup_zone":"Union Sq","total_trips":79836,"zone_rank":10}
+{"pickup_borough":"Manhattan","pickup_zone":"Murray Hill","total_trips":79822,"zone_rank":11}
+{"pickup_borough":"Manhattan","pickup_zone":"East Chelsea","total_trips":78141,"zone_rank":12}
+{"pickup_borough":"Manhattan","pickup_zone":"Lenox Hill West","total_trips":71868,"zone_rank":13}
+{"pickup_borough":"Manhattan","pickup_zone":"Clinton East","total_trips":66033,"zone_rank":14}
+{"pickup_borough":"Manhattan","pickup_zone":"East Village","total_trips":66001,"zone_rank":15}
+{"pickup_borough":"Manhattan","pickup_zone":"West Village","total_trips":61924,"zone_rank":16}
+{"pickup_borough":"Manhattan","pickup_zone":"Lenox Hill East","total_trips":61119,"zone_rank":17}
+{"pickup_borough":"Manhattan","pickup_zone":"Midtown South","total_trips":58968,"zone_rank":18}
+{"pickup_borough":"Manhattan","pickup_zone":"Upper West Side North","total_trips":58232,"zone_rank":19}
+{"pickup_borough":"Manhattan","pickup_zone":"Yorkville West","total_trips":56007,"zone_rank":20}
+{"pickup_borough":"Manhattan","pickup_zone":"Gramercy","total_trips":53808,"zone_rank":21}
+{"pickup_borough":"Manhattan","pickup_zone":"West Chelsea/Hudson Yards","total_trips":52828,"zone_rank":22}
+{"pickup_borough":"Manhattan","pickup_zone":"Sutton Place/Turtle Bay North","total_trips":51144,"zone_rank":23}
+{"pickup_borough":"Manhattan","pickup_zone":"Central Park","total_trips":46365,"zone_rank":24}
+{"pickup_borough":"Manhattan","pickup_zone":"Flatiron","total_trips":45089,"zone_rank":25}
+{"pickup_borough":"Manhattan","pickup_zone":"Greenwich Village North","total_trips":41556,"zone_rank":26}
+{"pickup_borough":"Manhattan","pickup_zone":"Yorkville East","total_trips":41385,"zone_rank":27}
+{"pickup_borough":"Manhattan","pickup_zone":"Garment District","total_trips":40842,"zone_rank":28}
+{"pickup_borough":"Manhattan","pickup_zone":"Greenwich Village South","total_trips":40164,"zone_rank":29}
+{"pickup_borough":"Manhattan","pickup_zone":"TriBeCa/Civic Center","total_trips":38289,"zone_rank":30}
+{"pickup_borough":"Manhattan","pickup_zone":"Lincoln Square West","total_trips":31495,"zone_rank":31}
+{"pickup_borough":"Manhattan","pickup_zone":"Lower East Side","total_trips":31034,"zone_rank":32}
+{"pickup_borough":"Manhattan","pickup_zone":"UN/Turtle Bay South","total_trips":30228,"zone_rank":33}
+{"pickup_borough":"Manhattan","pickup_zone":"Little Italy/NoLiTa","total_trips":28200,"zone_rank":34}
+{"pickup_borough":"Manhattan","pickup_zone":"Kips Bay","total_trips":27957,"zone_rank":35}
+{"pickup_borough":"Manhattan","pickup_zone":"Meatpacking/West Village West","total_trips":27353,"zone_rank":36}
+{"pickup_borough":"Manhattan","pickup_zone":"SoHo","total_trips":22808,"zone_rank":37}
+{"pickup_borough":"Manhattan","pickup_zone":"Manhattan Valley","total_trips":22311,"zone_rank":38}
+{"pickup_borough":"Manhattan","pickup_zone":"Battery Park City","total_trips":16998,"zone_rank":39}
+{"pickup_borough":"Manhattan","pickup_zone":"East Harlem South","total_trips":16983,"zone_rank":40}
+{"pickup_borough":"Manhattan","pickup_zone":"Financial District North","total_trips":16135,"zone_rank":41}
+{"pickup_borough":"Manhattan","pickup_zone":"Clinton West","total_trips":16023,"zone_rank":42}
+{"pickup_borough":"Manhattan","pickup_zone":"Morningside Heights","total_trips":15041,"zone_rank":43}
+{"pickup_borough":"Manhattan","pickup_zone":"Hudson Sq","total_trips":14363,"zone_rank":44}
+{"pickup_borough":"Manhattan","pickup_zone":"World Trade Center","total_trips":13440,"zone_rank":45}
+{"pickup_borough":"Manhattan","pickup_zone":"Financial District South","total_trips":8857,"zone_rank":46}
+{"pickup_borough":"Manhattan","pickup_zone":"Bloomingdale","total_trips":7722,"zone_rank":47}
+{"pickup_borough":"Manhattan","pickup_zone":"Central Harlem","total_trips":6283,"zone_rank":48}
+{"pickup_borough":"Manhattan","pickup_zone":"East Harlem North","total_trips":5426,"zone_rank":49}
+{"pickup_borough":"Manhattan","pickup_zone":"Alphabet City","total_trips":5246,"zone_rank":50}
+{"pickup_borough":"Manhattan","pickup_zone":"Seaport","total_trips":4856,"zone_rank":51}
+{"pickup_borough":"Manhattan","pickup_zone":"Chinatown","total_trips":4803,"zone_rank":52}
+{"pickup_borough":"Manhattan","pickup_zone":"Stuy Town/Peter Cooper Village","total_trips":3702,"zone_rank":53}
+{"pickup_borough":"Manhattan","pickup_zone":"Two Bridges/Seward Park","total_trips":3607,"zone_rank":54}
+{"pickup_borough":"Manhattan","pickup_zone":"Central Harlem North","total_trips":2315,"zone_rank":55}
+{"pickup_borough":"Manhattan","pickup_zone":"Washington Heights South","total_trips":2177,"zone_rank":56}
+{"pickup_borough":"Manhattan","pickup_zone":"Hamilton Heights","total_trips":2050,"zone_rank":57}
+{"pickup_borough":"Manhattan","pickup_zone":"Manhattanville","total_trips":1764,"zone_rank":58}
+{"pickup_borough":"Manhattan","pickup_zone":"Battery Park","total_trips":755,"zone_rank":59}
+{"pickup_borough":"Manhattan","pickup_zone":"Washington Heights North","total_trips":603,"zone_rank":60}
+{"pickup_borough":"Manhattan","pickup_zone":"Inwood","total_trips":267,"zone_rank":61}
+{"pickup_borough":"Manhattan","pickup_zone":"Roosevelt Island","total_trips":131,"zone_rank":62}
+{"pickup_borough":"Manhattan","pickup_zone":"Randalls Island","total_trips":121,"zone_rank":63}
+{"pickup_borough":"Manhattan","pickup_zone":"Inwood Hill Park","total_trips":27,"zone_rank":64}
+{"pickup_borough":"Manhattan","pickup_zone":"Marble Hill","total_trips":18,"zone_rank":65}
+{"pickup_borough":"Manhattan","pickup_zone":"Highbridge Park","total_trips":13,"zone_rank":66}
+{"pickup_borough":"N/A","pickup_zone":"Outside of NYC","total_trips":864,"zone_rank":1}
+{"pickup_borough":"Queens","pickup_zone":"JFK Airport","total_trips":146218,"zone_rank":1}
+{"pickup_borough":"Queens","pickup_zone":"LaGuardia Airport","total_trips":112163,"zone_rank":2}
+{"pickup_borough":"Queens","pickup_zone":"East Elmhurst","total_trips":8168,"zone_rank":3}
+{"pickup_borough":"Queens","pickup_zone":"Sunnyside","total_trips":2320,"zone_rank":4}
+{"pickup_borough":"Queens","pickup_zone":"Long Island City/Hunters Point","total_trips":2157,"zone_rank":5}
+{"pickup_borough":"Queens","pickup_zone":"Long Island City/Queens Plaza","total_trips":1596,"zone_rank":6}
+{"pickup_borough":"Queens","pickup_zone":"Astoria","total_trips":1579,"zone_rank":7}
+{"pickup_borough":"Queens","pickup_zone":"South Ozone Park","total_trips":1109,"zone_rank":8}
+{"pickup_borough":"Queens","pickup_zone":"Jackson Heights","total_trips":1106,"zone_rank":9}
+{"pickup_borough":"Queens","pickup_zone":"Steinway","total_trips":931,"zone_rank":10}
+{"pickup_borough":"Queens","pickup_zone":"Baisley Park","total_trips":656,"zone_rank":11}
+{"pickup_borough":"Queens","pickup_zone":"Queensbridge/Ravenswood","total_trips":631,"zone_rank":12}
+{"pickup_borough":"Queens","pickup_zone":"Woodside","total_trips":628,"zone_rank":13}
+{"pickup_borough":"Queens","pickup_zone":"Old Astoria","total_trips":572,"zone_rank":14}
+{"pickup_borough":"Queens","pickup_zone":"Flushing Meadows-Corona Park","total_trips":495,"zone_rank":15}
+{"pickup_borough":"Queens","pickup_zone":"Jamaica","total_trips":488,"zone_rank":16}
+{"pickup_borough":"Queens","pickup_zone":"Maspeth","total_trips":431,"zone_rank":17}
+{"pickup_borough":"Queens","pickup_zone":"Kew Gardens","total_trips":408,"zone_rank":18}
+{"pickup_borough":"Queens","pickup_zone":"Richmond Hill","total_trips":388,"zone_rank":19}
+{"pickup_borough":"Queens","pickup_zone":"South Jamaica","total_trips":346,"zone_rank":20}
+{"pickup_borough":"Queens","pickup_zone":"Springfield Gardens South","total_trips":320,"zone_rank":21}
+{"pickup_borough":"Queens","pickup_zone":"Forest Hills","total_trips":306,"zone_rank":22}
+{"pickup_borough":"Queens","pickup_zone":"Elmhurst","total_trips":256,"zone_rank":23}
+{"pickup_borough":"Queens","pickup_zone":"Elmhurst/Maspeth","total_trips":230,"zone_rank":24}
+{"pickup_borough":"Queens","pickup_zone":"Briarwood/Jamaica Hills","total_trips":213,"zone_rank":25}
+{"pickup_borough":"Queens","pickup_zone":"Saint Michaels Cemetery/Woodside","total_trips":168,"zone_rank":26}
+{"pickup_borough":"Queens","pickup_zone":"Rego Park","total_trips":167,"zone_rank":27}
+{"pickup_borough":"Queens","pickup_zone":"Ridgewood","total_trips":138,"zone_rank":28}
+{"pickup_borough":"Queens","pickup_zone":"Corona","total_trips":133,"zone_rank":29}
+{"pickup_borough":"Queens","pickup_zone":"Flushing","total_trips":90,"zone_rank":30}
+{"pickup_borough":"Queens","pickup_zone":"Howard Beach","total_trips":89,"zone_rank":31}
+{"pickup_borough":"Queens","pickup_zone":"Middle Village","total_trips":83,"zone_rank":32}
+{"pickup_borough":"Queens","pickup_zone":"Woodhaven","total_trips":60,"zone_rank":33}
+{"pickup_borough":"Queens","pickup_zone":"Ozone Park","total_trips":58,"zone_rank":34}
+{"pickup_borough":"Queens","pickup_zone":"North Corona","total_trips":51,"zone_rank":35}
+{"pickup_borough":"Queens","pickup_zone":"Kew Gardens Hills","total_trips":51,"zone_rank":35}
+{"pickup_borough":"Queens","pickup_zone":"College Point","total_trips":50,"zone_rank":37}
+{"pickup_borough":"Queens","pickup_zone":"Hillcrest/Pomonok","total_trips":41,"zone_rank":38}
+{"pickup_borough":"Queens","pickup_zone":"Rosedale","total_trips":39,"zone_rank":39}
+{"pickup_borough":"Queens","pickup_zone":"Queens Village","total_trips":37,"zone_rank":40}
+{"pickup_borough":"Queens","pickup_zone":"Queensboro Hill","total_trips":36,"zone_rank":41}
+{"pickup_borough":"Queens","pickup_zone":"Jamaica Estates","total_trips":36,"zone_rank":41}
+{"pickup_borough":"Queens","pickup_zone":"Springfield Gardens North","total_trips":34,"zone_rank":43}
+{"pickup_borough":"Queens","pickup_zone":"Cambria Heights","total_trips":32,"zone_rank":44}
+{"pickup_borough":"Queens","pickup_zone":"Glendale","total_trips":31,"zone_rank":45}
+{"pickup_borough":"Queens","pickup_zone":"Bellerose","total_trips":25,"zone_rank":46}
+{"pickup_borough":"Queens","pickup_zone":"Astoria Park","total_trips":24,"zone_rank":47}
+{"pickup_borough":"Queens","pickup_zone":"Saint Albans","total_trips":23,"zone_rank":48}
+{"pickup_borough":"Queens","pickup_zone":"Whitestone","total_trips":20,"zone_rank":49}
+{"pickup_borough":"Queens","pickup_zone":"Glen Oaks","total_trips":20,"zone_rank":49}
+{"pickup_borough":"Queens","pickup_zone":"Douglaston","total_trips":19,"zone_rank":51}
+{"pickup_borough":"Queens","pickup_zone":"Murray Hill-Queens","total_trips":18,"zone_rank":52}
+{"pickup_borough":"Queens","pickup_zone":"Bayside","total_trips":18,"zone_rank":52}
+{"pickup_borough":"Queens","pickup_zone":"Oakland Gardens","total_trips":15,"zone_rank":54}
+{"pickup_borough":"Queens","pickup_zone":"Auburndale","total_trips":14,"zone_rank":55}
+{"pickup_borough":"Queens","pickup_zone":"Fresh Meadows","total_trips":14,"zone_rank":55}
+{"pickup_borough":"Queens","pickup_zone":"Bay Terrace/Fort Totten","total_trips":12,"zone_rank":57}
+{"pickup_borough":"Queens","pickup_zone":"Jamaica Bay","total_trips":11,"zone_rank":58}
+{"pickup_borough":"Queens","pickup_zone":"Hollis","total_trips":11,"zone_rank":58}
+{"pickup_borough":"Queens","pickup_zone":"Laurelton","total_trips":11,"zone_rank":58}
+{"pickup_borough":"Queens","pickup_zone":"Far Rockaway","total_trips":11,"zone_rank":58}
+{"pickup_borough":"Queens","pickup_zone":"Forest Park/Highland Park","total_trips":10,"zone_rank":62}
+{"pickup_borough":"Queens","pickup_zone":"Willets Point","total_trips":8,"zone_rank":63}
+{"pickup_borough":"Queens","pickup_zone":"Hammels/Arverne","total_trips":8,"zone_rank":63}
+{"pickup_borough":"Queens","pickup_zone":"East Flushing","total_trips":7,"zone_rank":65}
+{"pickup_borough":"Queens","pickup_zone":"Broad Channel","total_trips":5,"zone_rank":66}
+{"pickup_borough":"Queens","pickup_zone":"Rockaway Park","total_trips":5,"zone_rank":66}
+{"pickup_borough":"Queens","pickup_zone":"Breezy Point/Fort Tilden/Riis Beach","total_trips":3,"zone_rank":68}
+{"pickup_borough":"Staten Island","pickup_zone":"Arrochar/Fort Wadsworth","total_trips":45,"zone_rank":1}
+{"pickup_borough":"Staten Island","pickup_zone":"Saint George/New Brighton","total_trips":6,"zone_rank":2}
+{"pickup_borough":"Staten Island","pickup_zone":"Bloomfield/Emerson Hill","total_trips":4,"zone_rank":3}
+{"pickup_borough":"Staten Island","pickup_zone":"New Dorp/Midland Beach","total_trips":4,"zone_rank":3}
+{"pickup_borough":"Staten Island","pickup_zone":"Stapleton","total_trips":4,"zone_rank":3}
+{"pickup_borough":"Staten Island","pickup_zone":"Grymes Hill/Clifton","total_trips":3,"zone_rank":6}
+{"pickup_borough":"Staten Island","pickup_zone":"Heartland Village/Todt Hill","total_trips":2,"zone_rank":7}
+{"pickup_borough":"Staten Island","pickup_zone":"Westerleigh","total_trips":2,"zone_rank":7}
+{"pickup_borough":"Staten Island","pickup_zone":"Rossville/Woodrow","total_trips":1,"zone_rank":9}
+{"pickup_borough":"Unknown","pickup_zone":"N/A","total_trips":3482,"zone_rank":1}
